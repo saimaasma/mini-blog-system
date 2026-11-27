@@ -1,0 +1,173 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #F8F6FA;
+    color: #32104F;
+    padding: 30px;
+    line-height: 1.6;
+}
+
+/* Navigation Bar */
+
+.navbar {
+    background: #32104F;
+    padding: 20px 35px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 10px;
+    margin-bottom: 35px;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.navbar .logo {
+    color: #FFFFFF;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.navbar .nav-links {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.navbar .nav-links a {
+    color: #FFFFFF;
+    font-size: 15px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.navbar .nav-links a:hover {
+    color: #DCC5F0;
+    text-decoration: underline;
+}
+
+/* Headings */
+
+h1, h2, h3 {
+    color: #32104F;
+    margin-bottom: 15px;
+}
+
+h1, h2 {
+    text-align: center;
+}
+
+/* Forms */
+
+form {
+    background: #FFFFFF;
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(50, 16, 79, 0.12);
+}
+
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    border: 1px solid #D8C9E5;
+    border-radius: 6px;
+    outline: none;
+    background: #FFFFFF;
+    color: #32104F;
+}
+
+input:focus, textarea:focus {
+    border-color: #5B2385;
+}
+
+button {
+    background: #32104F;
+    color: #FFFFFF;
+    padding: 11px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #5B2385;
+}
+
+/* Links */
+
+a {
+    color: #5B2385;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #32104F;
+    text-decoration: underline;
+}
+
+/* Post Cards */
+
+.post {
+    background: #FFFFFF;
+    max-width: 750px;
+    margin: 20px auto;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(50, 16, 79, 0.12);
+}
+
+.post-content {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+.post-actions {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    margin-top: 20px;
+    flex-wrap: wrap;
+}
+
+.post-actions form {
+    margin: 0;
+    padding: 0;
+    box-shadow: none;
+    background: transparent;
+}
+
+.edit-link {
+    background: #32104F;
+    color: #FFFFFF;
+    padding: 10px 18px;
+    border-radius: 6px;
+}
+
+.delete-button {
+    background: #A32035;
+}
+
+/* Mobile Design */
+
+@media (max-width: 600px) {
+    body {
+        padding: 15px;
+    }
+
+    .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .navbar .nav-links {
+        gap: 15px;
+    }
+}
