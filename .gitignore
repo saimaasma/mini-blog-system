@@ -1,0 +1,4 @@
+db.php
+config.php
+.env
+*.sql
